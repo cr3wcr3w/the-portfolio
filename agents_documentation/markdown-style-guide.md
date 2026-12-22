@@ -127,6 +127,19 @@ we can use 3 backticks ``` in new line and write snippet and close with 3 backti
 </html>
 ```
 
+## Mermaid Diagrams
+
+Use a `mermaid` fenced code block to render a diagram in a blog post:
+
+````markdown
+```mermaid
+flowchart LR
+    A[Write Markdown] --> B[Render Diagram]
+```
+````
+
+In the rendered post, use the zoom buttons or mouse wheel to zoom, then drag the diagram to pan.
+
 ## List Types
 
 ### Ordered List

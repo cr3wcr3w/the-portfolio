@@ -20,6 +20,7 @@ const {
 	description,
 	pubDate,
 	updatedDate,
+	withAiHelped,
 	heroImage,
 	newerPost,
 	olderPost,
@@ -41,6 +42,7 @@ const {
 					<p class="eyebrow">{sectionLabel} <span aria-hidden="true">/</span> <FormattedDate date={pubDate} /></p>
 					<h1>{title}</h1>
 					<p class="dek">{description}</p>
+					{withAiHelped && <p class="ai-assistance-badge">AI-assisted revision</p>}
 					{updatedDate && (
 						<p class="updated-date">
 							Updated <FormattedDate date={updatedDate} />
@@ -268,6 +270,19 @@ const {
 		font-family: var(--serif);
 		font-size: clamp(1.05rem, 2vw, 1.35rem);
 		line-height: 1.45;
+	}
+	.ai-assistance-badge {
+		display: inline-block;
+		margin: 1rem 0 0;
+		padding: 0.2rem 0.55rem;
+		border: 1px solid var(--accent);
+		border-radius: 999px;
+		color: var(--accent);
+		font-family: var(--mono);
+		font-size: 0.62rem;
+		font-weight: 700;
+		letter-spacing: 0.04em;
+		text-transform: uppercase;
 	}
 	.updated-date {
 		margin: 0.7rem 0 0;

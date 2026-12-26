@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" fill="none" role="img" aria-labelledby="title description">
+  <title id="title">A website request through the seven OSI layers</title>
+  <desc id="description">A browser request travels through a numbered conceptual stack of seven networking layers toward a web server, then the response returns.</desc>
+  <defs>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#c9c5bb"/></pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="m1 1 5 3-5 3" stroke="#171717" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  </defs>
+  <rect width="1200" height="675" fill="#f5f2ea"/>
+  <rect x="28" y="28" width="1144" height="619" fill="url(#dots)" opacity=".35" stroke="#c9c5bb"/>
+  <text x="66" y="72" fill="#171717" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2">A WEBSITE VISIT / THE OSI MODEL</text>
+  <text x="1134" y="72" text-anchor="end" fill="#686868" font-family="Arial,sans-serif" font-size="11" letter-spacing="1.5">SEVEN LAYERS / ONE REQUEST</text>
+  <path d="M66 91h1068" stroke="#c9c5bb"/>
+
+  <g font-family="Arial,sans-serif">
+    <rect x="78" y="232" width="225" height="188" rx="5" fill="#f5f2ea" stroke="#171717" stroke-width="1.4"/>
+    <path d="M78 274v-37a5 5 0 0 1 5-5h215a5 5 0 0 1 5 5v37z" fill="#171717"/>
+    <path d="M78 270h225v4H78z" fill="#171717"/>
+    <circle cx="97" cy="254" r="4" fill="#9e2929"/>
+    <circle cx="111" cy="254" r="4" fill="#c9c5bb"/>
+    <text x="190" y="258" text-anchor="middle" fill="#f5f2ea" font-size="10" font-weight="700" letter-spacing="1.1">LENA'S BROWSER</text>
+    <rect x="101" y="296" width="179" height="51" rx="3" fill="#ebe7dd" stroke="#2b5f8a"/>
+    <text x="115" y="316" fill="#686868" font-size="9" font-weight="700" letter-spacing=".8">HTTPS REQUEST</text>
+    <text x="115" y="335" fill="#171717" font-family="Courier New,monospace" font-size="10.5">/products/42</text>
+    <text x="190" y="384" text-anchor="middle" fill="#686868" font-size="9">DNS first / then connect</text>
+
+    <text x="600" y="130" text-anchor="middle" fill="#686868" font-size="9" font-weight="700" letter-spacing="1.5">CONCEPTUAL OSI REFERENCE STACK</text>
+    <rect x="380" y="148" width="440" height="48" rx="3" fill="#ebe7dd" stroke="#171717"/>
+    <circle cx="406" cy="172" r="14" fill="#2b5f8a"/>
+    <text x="406" y="176" text-anchor="middle" fill="#f5f2ea" font-size="10" font-weight="700">7</text>
+    <text x="432" y="168" fill="#171717" font-size="10" font-weight="700" letter-spacing=".7">APPLICATION</text>
+    <text x="432" y="183" fill="#686868" font-size="9">HTTP / DNS</text>
+
+    <rect x="380" y="202" width="440" height="48" rx="3" fill="#ebe7dd" stroke="#171717"/>
+    <circle cx="406" cy="226" r="14" fill="#9e2929"/>
+    <text x="406" y="230" text-anchor="middle" fill="#f5f2ea" font-size="10" font-weight="700">6</text>
+    <text x="432" y="222" fill="#171717" font-size="10" font-weight="700" letter-spacing=".7">PRESENTATION</text>
+    <text x="432" y="237" fill="#686868" font-size="9">Representation / TLS analogy</text>
+
+    <rect x="380" y="256" width="440" height="48" rx="3" fill="#ebe7dd" stroke="#171717"/>
+    <circle cx="406" cy="280" r="14" fill="#3f6b45"/>
+    <text x="406" y="284" text-anchor="middle" fill="#f5f2ea" font-size="10" font-weight="700">5</text>
+    <text x="432" y="276" fill="#171717" font-size="10" font-weight="700" letter-spacing=".7">SESSION</text>
+    <text x="432" y="291" fill="#686868" font-size="9">Dialogue coordination</text>
+
+    <rect x="380" y="310" width="440" height="48" rx="3" fill="#ebe7dd" stroke="#171717"/>
+    <circle cx="406" cy="334" r="14" fill="#2b5f8a"/>
+    <text x="406" y="338" text-anchor="middle" fill="#f5f2ea" font-size="10" font-weight="700">4</text>
+    <text x="432" y="330" fill="#171717" font-size="10" font-weight="700" letter-spacing=".7">TRANSPORT</text>
+    <text x="432" y="345" fill="#686868" font-size="9">TCP stream / port 443</text>
+
+    <rect x="380" y="364" width="440" height="48" rx="3" fill="#ebe7dd" stroke="#171717"/>
+    <circle cx="406" cy="388" r="14" fill="#9e2929"/>
+    <text x="406" y="392" text-anchor="middle" fill="#f5f2ea" font-size="10" font-weight="700">3</text>
+    <text x="432" y="384" fill="#171717" font-size="10" font-weight="700" letter-spacing=".7">NETWORK</text>
+    <text x="432" y="399" fill="#686868" font-size="9">IP address / routing</text>
+
+    <rect x="380" y="418" width="440" height="48" rx="3" fill="#ebe7dd" stroke="#171717"/>
+    <circle cx="406" cy="442" r="14" fill="#3f6b45"/>
+    <text x="406" y="446" text-anchor="middle" fill="#f5f2ea" font-size="10" font-weight="700">2</text>
+    <text x="432" y="438" fill="#171717" font-size="10" font-weight="700" letter-spacing=".7">DATA LINK</text>
+    <text x="432" y="453" fill="#686868" font-size="9">Wi-Fi / Ethernet frame</text>
+
+    <rect x="380" y="472" width="440" height="48" rx="3" fill="#ebe7dd" stroke="#171717"/>
+    <circle cx="406" cy="496" r="14" fill="#2b5f8a"/>
+    <text x="406" y="500" text-anchor="middle" fill="#f5f2ea" font-size="10" font-weight="700">1</text>
+    <text x="432" y="492" fill="#171717" font-size="10" font-weight="700" letter-spacing=".7">PHYSICAL</text>
+    <text x="432" y="507" fill="#686868" font-size="9">Radio / copper / fiber signals</text>
+
+    <path d="M303 326h67" stroke="#2b5f8a" stroke-width="1.7" marker-end="url(#arrow)"/>
+    <text x="337" y="308" text-anchor="middle" fill="#2b5f8a" font-size="8" font-weight="700" letter-spacing=".7">REQUEST</text>
+    <path d="M830 326h67" stroke="#3f6b45" stroke-width="1.7" marker-end="url(#arrow)"/>
+    <text x="863" y="308" text-anchor="middle" fill="#3f6b45" font-size="8" font-weight="700" letter-spacing=".7">RESPONSE</text>
+
+    <rect x="897" y="232" width="225" height="188" rx="5" fill="#f5f2ea" stroke="#171717" stroke-width="1.4"/>
+    <path d="M897 274v-37a5 5 0 0 1 5-5h215a5 5 0 0 1 5 5v37z" fill="#171717"/>
+    <path d="M897 270h225v4H897z" fill="#171717"/>
+    <text x="1010" y="258" text-anchor="middle" fill="#f5f2ea" font-size="10" font-weight="700" letter-spacing="1.1">WEBSITE SERVER</text>
+    <rect x="920" y="296" width="179" height="51" rx="3" fill="#ebe7dd" stroke="#3f6b45"/>
+    <text x="934" y="316" fill="#686868" font-size="9" font-weight="700" letter-spacing=".8">HTTP RESPONSE</text>
+    <text x="934" y="335" fill="#171717" font-family="Courier New,monospace" font-size="10.5">200 OK / HTML</text>
+    <text x="1010" y="384" text-anchor="middle" fill="#686868" font-size="9">Unwrap and process data</text>
+  </g>
+  <path d="M66 560h1068" stroke="#c9c5bb"/>
+  <text x="66" y="592" fill="#171717" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1">DATA DESCENDS THE STACK / THE RECEIVER PROCESSES IT IN REVERSE</text>
+  <text x="66" y="617" fill="#9e2929" font-family="Arial,sans-serif" font-size="9" letter-spacing=".8">OSI IS A TROUBLESHOOTING MODEL / REAL PROTOCOLS DO NOT FIT EVERY BOX</text>
+  <text x="1134" y="617" text-anchor="end" fill="#686868" font-family="Arial,sans-serif" font-size="10">012</text>
+</svg>

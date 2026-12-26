@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" fill="none" role="img" aria-labelledby="title description">
+  <title id="title">Software testing</title>
+  <desc id="description">A testing pyramid layers broad unit tests, integration checks, and focused end-to-end tests inside a continuous quality workflow.</desc>
+  <defs>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#c9c5bb"/></pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="m1 1 5 3-5 3" stroke="#9e2929" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  </defs>
+  <rect width="1200" height="675" fill="#f5f2ea"/>
+  <rect x="28" y="28" width="1144" height="619" fill="url(#dots)" opacity=".4" stroke="#c9c5bb"/>
+  <text x="66" y="72" fill="#171717" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2">SOFTWARE TESTING</text>
+  <text x="1134" y="72" text-anchor="end" fill="#686868" font-family="Arial,sans-serif" font-size="11" letter-spacing="1.5">VERIFY / VALIDATE / SHIP WITH CONFIDENCE</text>
+  <path d="M66 91h1068" stroke="#c9c5bb"/>
+
+  <g font-family="Arial,sans-serif">
+    <rect x="82" y="169" width="235" height="257" rx="4" fill="#f5f2ea" stroke="#c9c5bb"/>
+    <text x="106" y="203" fill="#686868" font-size="10" font-weight="700" letter-spacing="1.4">QUALITY GATES</text>
+    <circle cx="121" cy="253" r="17" fill="#ebe7dd" stroke="#171717"/>
+    <path d="m114 253 5 5 10-11" stroke="#9e2929" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="154" y="250" fill="#171717" font-size="12" font-weight="700">BUILD</text>
+    <text x="154" y="267" fill="#686868" font-size="10">Smoke checks</text>
+    <path d="M121 270v34" stroke="#c9c5bb"/>
+    <circle cx="121" cy="329" r="17" fill="#ebe7dd" stroke="#171717"/>
+    <path d="m114 329 5 5 10-11" stroke="#9e2929" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="154" y="326" fill="#171717" font-size="12" font-weight="700">INTEGRATE</text>
+    <text x="154" y="343" fill="#686868" font-size="10">Contract checks</text>
+    <path d="M121 346v34" stroke="#c9c5bb"/>
+    <circle cx="121" cy="405" r="17" fill="#ebe7dd" stroke="#171717"/>
+    <path d="m114 405 5 5 10-11" stroke="#9e2929" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="154" y="402" fill="#171717" font-size="12" font-weight="700">RELEASE</text>
+    <text x="154" y="419" fill="#686868" font-size="10">User workflows</text>
+
+    <text x="590" y="151" text-anchor="middle" fill="#686868" font-size="10" font-weight="700" letter-spacing="1.5">TESTING PYRAMID</text>
+    <path d="M590 188 386 505h408z" fill="#ebe7dd" stroke="#171717" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M438 424h304M490 342h200M543 260h94" stroke="#171717" stroke-width="1.4"/>
+    <path d="M438 424h304l-53 81H386z" fill="#c9c5bb" opacity=".55"/>
+    <path d="M490 342h200l-53 82H438z" fill="#9e2929" opacity=".2"/>
+    <path d="M543 260h94l-53 82h-94z" fill="#9e2929" opacity=".55"/>
+    <circle cx="495" cy="461" r="5" fill="#171717"/><circle cx="534" cy="461" r="5" fill="#171717"/><circle cx="573" cy="461" r="5" fill="#171717"/><circle cx="612" cy="461" r="5" fill="#171717"/><circle cx="651" cy="461" r="5" fill="#171717"/><circle cx="690" cy="461" r="5" fill="#171717"/>
+    <rect x="542" y="366" width="96" height="28" rx="14" fill="#f5f2ea" stroke="#9e2929"/>
+    <text x="590" y="384" text-anchor="middle" fill="#171717" font-size="9" font-weight="700">INTEGRATION</text>
+    <rect x="555" y="279" width="70" height="27" rx="13" fill="#f5f2ea" stroke="#9e2929"/>
+    <text x="590" y="297" text-anchor="middle" fill="#171717" font-size="9" font-weight="700">E2E</text>
+    <text x="590" y="532" text-anchor="middle" fill="#171717" font-size="10" font-weight="700" letter-spacing="1">MANY FAST / FEW BROAD</text>
+
+    <rect x="862" y="169" width="250" height="257" rx="4" fill="#f5f2ea" stroke="#c9c5bb"/>
+    <text x="886" y="203" fill="#686868" font-size="10" font-weight="700" letter-spacing="1.4">WHAT TO VALIDATE</text>
+    <rect x="887" y="226" width="43" height="43" rx="3" fill="#ebe7dd" stroke="#171717"/>
+    <path d="M898 247h21M908 236v22" stroke="#9e2929" stroke-width="1.5"/>
+    <text x="947" y="244" fill="#171717" font-size="12" font-weight="700">FUNCTION</text>
+    <text x="947" y="261" fill="#686868" font-size="10">Expected behavior</text>
+    <rect x="887" y="292" width="43" height="43" rx="3" fill="#ebe7dd" stroke="#171717"/>
+    <path d="M896 313h25M899 306h19M899 320h19" stroke="#9e2929" stroke-width="1.5" stroke-linecap="round"/>
+    <text x="947" y="310" fill="#171717" font-size="12" font-weight="700">INTEGRATION</text>
+    <text x="947" y="327" fill="#686868" font-size="10">Services together</text>
+    <rect x="887" y="358" width="43" height="43" rx="3" fill="#ebe7dd" stroke="#171717"/>
+    <path d="M896 387v-12l8 6 8-13 8 7" stroke="#9e2929" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="947" y="376" fill="#171717" font-size="12" font-weight="700">PERFORMANCE</text>
+    <text x="947" y="393" fill="#686868" font-size="10">Load and reliability</text>
+  </g>
+  <path d="M66 558h1068" stroke="#c9c5bb"/>
+  <text x="66" y="597" fill="#171717" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">CATCH FAILURES EARLY / TEST THE USER'S REAL PATH</text>
+  <text x="1134" y="597" text-anchor="end" fill="#686868" font-family="Arial,sans-serif" font-size="10">008</text>
+</svg>

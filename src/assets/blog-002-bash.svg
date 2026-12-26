@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" fill="none" role="img" aria-labelledby="title description">
+  <title id="title">Introduction to Bash</title>
+  <desc id="description">A command-line terminal turns shell commands into a repeatable automation pipeline.</desc>
+  <defs>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#c9c5bb"/></pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="m1 1 5 3-5 3" stroke="#9e2929" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  </defs>
+  <rect width="1200" height="675" fill="#f5f2ea"/>
+  <rect x="28" y="28" width="1144" height="619" fill="url(#dots)" opacity=".4" stroke="#c9c5bb"/>
+  <text x="66" y="72" fill="#171717" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2">INTRODUCTION TO BASH</text>
+  <text x="1134" y="72" text-anchor="end" fill="#686868" font-family="Arial,sans-serif" font-size="11" letter-spacing="1.5">COMMAND / PIPE / AUTOMATE</text>
+  <path d="M66 91h1068" stroke="#c9c5bb"/>
+
+  <rect x="74" y="132" width="692" height="424" rx="5" fill="#171717"/>
+  <path d="M74 173v-36a5 5 0 0 1 5-5h682a5 5 0 0 1 5 5v36z" fill="#ebe7dd"/>
+  <circle cx="96" cy="152" r="5" fill="#9e2929"/><circle cx="114" cy="152" r="5" fill="#c9c5bb"/><circle cx="132" cy="152" r="5" fill="#686868"/>
+  <text x="420" y="156" text-anchor="middle" fill="#686868" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">TEAM-SHELL / TERMINAL</text>
+  <g font-family="Courier New,monospace" font-size="17">
+    <text x="110" y="220" fill="#9e2929">$</text><text x="132" y="220" fill="#f5f2ea">find ./logs -name "*.log"</text>
+    <text x="110" y="264" fill="#9e2929">$</text><text x="132" y="264" fill="#f5f2ea">grep -i "error" app.log</text>
+    <text x="132" y="291" fill="#aaa69c" font-size="13">app.log:42: connection timed out</text>
+    <text x="110" y="338" fill="#9e2929">$</text><text x="132" y="338" fill="#f5f2ea">for file in ./logs/*.log; do</text>
+    <text x="150" y="373" fill="#9e2929">›</text><text x="173" y="373" fill="#f5f2ea">grep -H "ERROR" "$file"</text>
+    <text x="150" y="408" fill="#9e2929">›</text><text x="173" y="408" fill="#f5f2ea">done | sort -u</text>
+    <text x="110" y="462" fill="#9e2929">$</text><text x="132" y="462" fill="#f5f2ea">./check-logs.sh</text>
+    <text x="132" y="500" fill="#b9c6a5" font-size="14">3 issues found  ·  report saved</text>
+  </g>
+  <path d="M795 210h70M795 344h70M795 478h70" stroke="#9e2929" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <g font-family="Arial,sans-serif">
+    <rect x="878" y="165" width="233" height="91" rx="4" fill="#f5f2ea" stroke="#c9c5bb"/>
+    <circle cx="908" cy="210" r="15" fill="#ebe7dd" stroke="#171717"/>
+    <path d="m903 205 5 5-5 5M912 215h8" stroke="#9e2929" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="938" y="205" fill="#171717" font-size="12" font-weight="700">COMMANDS</text>
+    <text x="938" y="224" fill="#686868" font-size="11">Inspect and transform</text>
+    <rect x="878" y="299" width="233" height="91" rx="4" fill="#f5f2ea" stroke="#c9c5bb"/>
+    <path d="M895 327h26v25h-26zM901 334h14M901 340h14M901 346h9" stroke="#171717" stroke-width="1.4"/>
+    <text x="938" y="339" fill="#171717" font-size="12" font-weight="700">SCRIPTS</text>
+    <text x="938" y="358" fill="#686868" font-size="11">Repeat reliable steps</text>
+    <rect x="878" y="433" width="233" height="91" rx="4" fill="#f5f2ea" stroke="#c9c5bb"/>
+    <path d="M902 462v31M902 469h17v-7M902 480h17v7M919 462l-4-4M919 462l-4 4M919 487l-4-4M919 487l-4 4" stroke="#9e2929" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="938" y="473" fill="#171717" font-size="12" font-weight="700">AUTOMATION</text>
+    <text x="938" y="492" fill="#686868" font-size="11">Turn work into a tool</text>
+  </g>
+  <path d="M66 582h1068" stroke="#c9c5bb"/>
+  <text x="66" y="615" fill="#686868" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.2">SMALL COMMANDS / COMBINED INTO PRACTICAL WORKFLOWS</text>
+  <text x="1134" y="615" text-anchor="end" fill="#686868" font-family="Arial,sans-serif" font-size="10">002</text>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" fill="none" role="img" aria-labelledby="title description">
+  <title id="title">API design patterns</title>
+  <desc id="description">A consistent REST API connects predictable resource URLs and HTTP methods to structured responses, errors, and pagination.</desc>
+  <defs>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#c9c5bb"/></pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="m1 1 5 3-5 3" stroke="#9e2929" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  </defs>
+  <rect width="1200" height="675" fill="#f5f2ea"/>
+  <rect x="28" y="28" width="1144" height="619" fill="url(#dots)" opacity=".4" stroke="#c9c5bb"/>
+  <text x="66" y="72" fill="#171717" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2">API DESIGN PATTERNS</text>
+  <text x="1134" y="72" text-anchor="end" fill="#686868" font-family="Arial,sans-serif" font-size="11" letter-spacing="1.5">PREDICTABLE / CONSISTENT / VERSIONED</text>
+  <path d="M66 91h1068" stroke="#c9c5bb"/>
+
+  <g font-family="Arial,sans-serif">
+    <text x="87" y="151" fill="#686868" font-size="10" font-weight="700" letter-spacing="1.5">HTTP REQUEST</text>
+    <rect x="83" y="174" width="304" height="320" rx="5" fill="#171717"/>
+    <path d="M83 216v-37a5 5 0 0 1 5-5h294a5 5 0 0 1 5 5v37z" fill="#ebe7dd"/>
+    <circle cx="104" cy="195" r="5" fill="#9e2929"/><circle cx="122" cy="195" r="5" fill="#c9c5bb"/>
+    <text x="235" y="199" text-anchor="middle" fill="#686868" font-size="10" font-weight="700" letter-spacing="1.3">REQUEST / JSON</text>
+    <text x="111" y="257" fill="#b9c6a5" font-family="Courier New,monospace" font-size="14">GET</text>
+    <text x="151" y="257" fill="#f5f2ea" font-family="Courier New,monospace" font-size="14">/v1/users/42</text>
+    <path d="M111 278h245" stroke="#686868"/>
+    <text x="111" y="310" fill="#9e2929" font-family="Courier New,monospace" font-size="12">Accept:</text>
+    <text x="169" y="310" fill="#f5f2ea" font-family="Courier New,monospace" font-size="12">application/json</text>
+    <text x="111" y="348" fill="#686868" font-family="Courier New,monospace" font-size="12">Authorization: Bearer …</text>
+    <rect x="111" y="385" width="245" height="75" rx="3" fill="#252525"/>
+    <text x="128" y="412" fill="#f5f2ea" font-family="Courier New,monospace" font-size="12">{ "id": 42,</text>
+    <text x="146" y="436" fill="#f5f2ea" font-family="Courier New,monospace" font-size="12">"name": "Ada" }</text>
+
+    <path d="M387 334h107" stroke="#9e2929" stroke-width="1.8" marker-end="url(#arrow)"/>
+    <text x="439" y="314" text-anchor="middle" fill="#686868" font-size="10" letter-spacing="1">ROUTE</text>
+    <rect x="510" y="207" width="250" height="254" rx="5" fill="#ebe7dd" stroke="#171717" stroke-width="1.5"/>
+    <rect x="510" y="207" width="250" height="44" rx="5" fill="#171717"/>
+    <path d="M510 247v4h250v-4" fill="#171717"/>
+    <text x="635" y="235" text-anchor="middle" fill="#f5f2ea" font-size="11" font-weight="700" letter-spacing="1.4">RESOURCE HANDLER</text>
+    <rect x="536" y="278" width="198" height="43" rx="3" fill="#f5f2ea" stroke="#c9c5bb"/>
+    <text x="635" y="305" text-anchor="middle" fill="#171717" font-size="11" font-weight="700">/users/{id}</text>
+    <path d="M555 345h160M555 365h122M555 385h143" stroke="#686868" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="549" cy="345" r="3" fill="#9e2929"/><circle cx="549" cy="365" r="3" fill="#9e2929"/><circle cx="549" cy="385" r="3" fill="#9e2929"/>
+    <text x="635" y="430" text-anchor="middle" fill="#686868" font-size="10">VALIDATE / EXECUTE / RESPOND</text>
+    <path d="M760 334h89" stroke="#9e2929" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+    <text x="878" y="151" fill="#686868" font-size="10" font-weight="700" letter-spacing="1.5">CONSISTENT RESPONSE</text>
+    <rect x="866" y="174" width="250" height="158" rx="4" fill="#f5f2ea" stroke="#171717" stroke-width="1.4"/>
+    <rect x="866" y="174" width="250" height="38" rx="4" fill="#171717"/>
+    <path d="M866 208v4h250v-4" fill="#171717"/>
+    <text x="888" y="199" fill="#f5f2ea" font-size="11" font-weight="700">200 OK</text>
+    <text x="890" y="245" fill="#9e2929" font-family="Courier New,monospace" font-size="12">{"data": { ... }}</text>
+    <text x="890" y="273" fill="#686868" font-family="Courier New,monospace" font-size="11">"meta": { ... }</text>
+    <path d="M890 296h182" stroke="#c9c5bb"/>
+    <text x="890" y="317" fill="#686868" font-size="10">stable shape / clear status</text>
+
+    <rect x="866" y="354" width="250" height="140" rx="4" fill="#f5f2ea" stroke="#c9c5bb"/>
+    <text x="889" y="383" fill="#171717" font-size="11" font-weight="700" letter-spacing="1">THE SAME CONTRACT</text>
+    <circle cx="893" cy="416" r="4" fill="#9e2929"/><text x="907" y="420" fill="#686868" font-size="10">meaningful status codes</text>
+    <circle cx="893" cy="443" r="4" fill="#9e2929"/><text x="907" y="447" fill="#686868" font-size="10">predictable pagination</text>
+    <circle cx="893" cy="470" r="4" fill="#9e2929"/><text x="907" y="474" fill="#686868" font-size="10">consistent error details</text>
+  </g>
+  <path d="M66 550h1068" stroke="#c9c5bb"/>
+  <text x="66" y="589" fill="#171717" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.1">DESIGN THE CONTRACT FOR PEOPLE AND MACHINES</text>
+  <text x="1134" y="589" text-anchor="end" fill="#686868" font-family="Arial,sans-serif" font-size="10">009</text>
+</svg>

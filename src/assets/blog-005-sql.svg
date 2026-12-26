@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" fill="none" role="img" aria-labelledby="title description">
+  <title id="title">SQL naming conventions and best practices</title>
+  <desc id="description">A structured SQL query joins and filters relational data to produce an ordered result set.</desc>
+  <defs>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#c9c5bb"/></pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="m1 1 5 3-5 3" stroke="#9e2929" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  </defs>
+  <rect width="1200" height="675" fill="#f5f2ea"/>
+  <rect x="28" y="28" width="1144" height="619" fill="url(#dots)" opacity=".4" stroke="#c9c5bb"/>
+  <text x="66" y="72" fill="#171717" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2">SQL / NAMING &amp; QUERYING</text>
+  <text x="1134" y="72" text-anchor="end" fill="#686868" font-family="Arial,sans-serif" font-size="11" letter-spacing="1.5">ASK / JOIN / SHAPE DATA</text>
+  <path d="M66 91h1068" stroke="#c9c5bb"/>
+
+  <rect x="76" y="132" width="560" height="392" rx="5" fill="#171717"/>
+  <path d="M76 174v-37a5 5 0 0 1 5-5h550a5 5 0 0 1 5 5v37z" fill="#ebe7dd"/>
+  <circle cx="98" cy="153" r="5" fill="#9e2929"/><circle cx="116" cy="153" r="5" fill="#c9c5bb"/><circle cx="134" cy="153" r="5" fill="#686868"/>
+  <text x="358" y="157" text-anchor="middle" fill="#686868" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">QUERY EDITOR / ORDERS.SQL</text>
+  <g font-family="Courier New,monospace" font-size="17">
+    <text x="111" y="221" fill="#9e2929">SELECT</text><text x="198" y="221" fill="#f5f2ea"> users.name, orders.total</text>
+    <text x="111" y="259" fill="#9e2929">FROM</text><text x="176" y="259" fill="#f5f2ea"> users</text>
+    <text x="111" y="297" fill="#9e2929">JOIN</text><text x="176" y="297" fill="#f5f2ea"> orders</text>
+    <text x="111" y="335" fill="#9e2929">ON</text><text x="143" y="335" fill="#f5f2ea"> orders.user_id = users.id</text>
+    <text x="111" y="373" fill="#9e2929">WHERE</text><text x="187" y="373" fill="#f5f2ea"> orders.status = 'paid'</text>
+    <text x="111" y="411" fill="#9e2929">ORDER BY</text><text x="220" y="411" fill="#f5f2ea"> orders.created_at DESC</text>
+    <text x="111" y="465" fill="#b9c6a5" font-size="14">-- clear names, explicit relationships</text>
+  </g>
+  <path d="M661 326h91" stroke="#9e2929" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <text x="706" y="306" text-anchor="middle" fill="#686868" font-family="Arial,sans-serif" font-size="10" letter-spacing="1">EXECUTE</text>
+
+  <rect x="775" y="132" width="350" height="392" rx="4" fill="#f5f2ea" stroke="#171717" stroke-width="1.5"/>
+  <rect x="775" y="132" width="350" height="47" rx="4" fill="#171717"/>
+  <path d="M775 175v4h350v-4" fill="#171717"/>
+  <text x="798" y="162" fill="#f5f2ea" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.3">RESULT SET</text>
+  <g font-family="Arial,sans-serif" font-size="12">
+    <rect x="797" y="202" width="306" height="45" fill="#ebe7dd"/>
+    <text x="815" y="230" fill="#171717" font-weight="700">USER</text><text x="960" y="230" fill="#171717" font-weight="700">TOTAL</text>
+    <path d="M797 247h306M797 297h306M797 347h306M797 397h306M797 447h306M938 202v295" stroke="#c9c5bb"/>
+    <text x="815" y="278" fill="#171717">A. Morgan</text><text x="960" y="278" fill="#171717">$128.00</text>
+    <text x="815" y="328" fill="#171717">J. Lee</text><text x="960" y="328" fill="#171717">$94.50</text>
+    <text x="815" y="378" fill="#171717">S. Patel</text><text x="960" y="378" fill="#171717">$72.00</text>
+    <text x="815" y="428" fill="#171717">R. Diaz</text><text x="960" y="428" fill="#171717">$61.25</text>
+  </g>
+  <rect x="797" y="468" width="306" height="30" rx="2" fill="#ebe7dd"/>
+  <text x="815" y="488" fill="#686868" font-family="Arial,sans-serif" font-size="10" letter-spacing="1">4 ROWS / SORTED BY NEWEST</text>
+  <path d="M66 564h1068" stroke="#c9c5bb"/>
+  <text x="66" y="602" fill="#686868" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.2">CONSISTENT NAMES MAKE QUERIES EASIER TO READ AND MAINTAIN</text>
+  <text x="1134" y="602" text-anchor="end" fill="#686868" font-family="Arial,sans-serif" font-size="10">005</text>
+</svg>

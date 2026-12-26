@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" fill="none" role="img" aria-labelledby="title description">
+  <title id="title">Database normalization</title>
+  <desc id="description">Repeated customer and order data is separated into related tables to improve consistency and protect data integrity.</desc>
+  <defs>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#c9c5bb"/></pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="m1 1 5 3-5 3" stroke="#9e2929" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  </defs>
+  <rect width="1200" height="675" fill="#f5f2ea"/>
+  <rect x="28" y="28" width="1144" height="619" fill="url(#dots)" opacity=".4" stroke="#c9c5bb"/>
+  <text x="66" y="72" fill="#171717" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2">DATABASE NORMALIZATION</text>
+  <text x="1134" y="72" text-anchor="end" fill="#686868" font-family="Arial,sans-serif" font-size="11" letter-spacing="1.5">LESS DUPLICATION / MORE INTEGRITY</text>
+  <path d="M66 91h1068" stroke="#c9c5bb"/>
+
+  <text x="94" y="139" fill="#686868" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.5">BEFORE / REPEATED FACTS</text>
+  <rect x="94" y="158" width="422" height="335" rx="4" fill="#f5f2ea" stroke="#171717" stroke-width="1.5"/>
+  <rect x="94" y="158" width="422" height="47" rx="4" fill="#171717"/>
+  <path d="M94 201v4h422v-4" fill="#171717"/>
+  <g font-family="Arial,sans-serif" font-size="11">
+    <text x="116" y="187" fill="#f5f2ea" font-weight="700">ORDER</text><text x="218" y="187" fill="#f5f2ea" font-weight="700">CUSTOMER</text><text x="366" y="187" fill="#f5f2ea" font-weight="700">EMAIL</text>
+    <path d="M94 252h422M94 299h422M94 346h422M94 393h422M94 440h422M198 205v288M349 205v288" stroke="#c9c5bb"/>
+    <text x="116" y="234" fill="#171717">#1042</text><text x="218" y="234" fill="#171717">A. Morgan</text><text x="366" y="234" fill="#9e2929">a@shop.dev</text>
+    <text x="116" y="281" fill="#171717">#1043</text><text x="218" y="281" fill="#171717">A. Morgan</text><text x="366" y="281" fill="#9e2929">a@shop.dev</text>
+    <text x="116" y="328" fill="#171717">#1044</text><text x="218" y="328" fill="#171717">J. Lee</text><text x="366" y="328" fill="#171717">j@shop.dev</text>
+    <text x="116" y="375" fill="#171717">#1045</text><text x="218" y="375" fill="#171717">A. Morgan</text><text x="366" y="375" fill="#9e2929">a@shop.dev</text>
+    <text x="116" y="422" fill="#171717">#1046</text><text x="218" y="422" fill="#171717">J. Lee</text><text x="366" y="422" fill="#171717">j@shop.dev</text>
+    <text x="116" y="469" fill="#686868" font-style="italic">customer facts copied per order</text>
+  </g>
+  <path d="M548 325h81" stroke="#9e2929" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="588" y="306" text-anchor="middle" fill="#686868" font-family="Arial,sans-serif" font-size="10" letter-spacing="1">SPLIT BY FACT</text>
+
+  <text x="664" y="139" fill="#686868" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.5">AFTER / RELATED TABLES</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="665" y="158" width="222" height="145" rx="4" fill="#f5f2ea" stroke="#171717" stroke-width="1.4"/>
+    <rect x="665" y="158" width="222" height="37" rx="4" fill="#171717"/>
+    <path d="M665 191v4h222v-4" fill="#171717"/>
+    <text x="684" y="182" fill="#f5f2ea" font-size="12" font-weight="700">CUSTOMERS</text>
+    <text x="684" y="222" fill="#9e2929" font-size="11">PK</text><text x="714" y="222" fill="#171717" font-size="12">customer_id</text>
+    <text x="684" y="247" fill="#171717" font-size="12">name</text><text x="684" y="272" fill="#171717" font-size="12">email</text>
+
+    <rect x="920" y="158" width="222" height="145" rx="4" fill="#f5f2ea" stroke="#171717" stroke-width="1.4"/>
+    <rect x="920" y="158" width="222" height="37" rx="4" fill="#171717"/>
+    <path d="M920 191v4h222v-4" fill="#171717"/>
+    <text x="939" y="182" fill="#f5f2ea" font-size="12" font-weight="700">ORDERS</text>
+    <text x="939" y="222" fill="#9e2929" font-size="11">PK</text><text x="969" y="222" fill="#171717" font-size="12">order_id</text>
+    <text x="939" y="247" fill="#9e2929" font-size="11">FK</text><text x="969" y="247" fill="#171717" font-size="12">customer_id</text>
+    <text x="939" y="272" fill="#171717" font-size="12">order_date</text>
+
+    <rect x="793" y="360" width="222" height="122" rx="4" fill="#f5f2ea" stroke="#171717" stroke-width="1.4"/>
+    <rect x="793" y="360" width="222" height="37" rx="4" fill="#171717"/>
+    <path d="M793 393v4h222v-4" fill="#171717"/>
+    <text x="812" y="384" fill="#f5f2ea" font-size="12" font-weight="700">ORDER ITEMS</text>
+    <text x="812" y="425" fill="#9e2929" font-size="11">FK</text><text x="842" y="425" fill="#171717" font-size="12">order_id</text>
+    <text x="812" y="451" fill="#9e2929" font-size="11">FK</text><text x="842" y="451" fill="#171717" font-size="12">product_id</text>
+  </g>
+  <path d="M887 225h33M887 272h12v118h-12M1031 303v57" stroke="#9e2929" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="887" cy="225" r="3" fill="#9e2929"/><circle cx="1031" cy="303" r="3" fill="#9e2929"/>
+  <path d="M66 548h1068" stroke="#c9c5bb"/>
+  <text x="66" y="589" fill="#171717" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">ONE FACT / ONE PLACE / CLEAR RELATIONSHIPS</text>
+  <text x="1134" y="589" text-anchor="end" fill="#686868" font-family="Arial,sans-serif" font-size="10">003</text>
+</svg>

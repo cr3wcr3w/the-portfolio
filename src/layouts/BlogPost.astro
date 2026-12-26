@@ -11,9 +11,21 @@ type StoryLink = { id: string; title: string };
 type Props = CollectionEntry<'blog'>['data'] & {
 	newerPost?: StoryLink;
 	olderPost?: StoryLink;
+	sectionLabel?: string;
+	postBasePath?: string;
 };
 
-const { title, description, pubDate, updatedDate, heroImage, newerPost, olderPost } = Astro.props;
+const {
+	title,
+	description,
+	pubDate,
+	updatedDate,
+	heroImage,
+	newerPost,
+	olderPost,
+	sectionLabel = 'From the journal',
+	postBasePath = '/blog',
+} = Astro.props;
 ---
 
 <!doctype html>
@@ -26,7 +38,7 @@ const { title, description, pubDate, updatedDate, heroImage, newerPost, olderPos
 		<main class="article-shell" transition:animate="fade">
 			<article>
 				<header class="article-header">
-					<p class="eyebrow">From the journal <span aria-hidden="true">/</span> <FormattedDate date={pubDate} /></p>
+					<p class="eyebrow">{sectionLabel} <span aria-hidden="true">/</span> <FormattedDate date={pubDate} /></p>
 					<h1>{title}</h1>
 					<p class="dek">{description}</p>
 					{updatedDate && (
@@ -45,14 +57,14 @@ const { title, description, pubDate, updatedDate, heroImage, newerPost, olderPos
 				</div>
 				<nav class="article-nav" aria-label="Article navigation">
 					{newerPost ? (
-						<a class="story-jump story-jump--newer" href={`/blog/${newerPost.id}/`}>
+						<a class="story-jump story-jump--newer" href={`${postBasePath}/${newerPost.id}/`}>
 							<span>← Newer story</span>
 							<strong>{newerPost.title}</strong>
 						</a>
 					) : <span class="story-jump-placeholder" aria-hidden="true"></span>}
 					<a class="archive-return" href="/">Back to the archive</a>
 					{olderPost ? (
-						<a class="story-jump story-jump--older" href={`/blog/${olderPost.id}/`}>
+						<a class="story-jump story-jump--older" href={`${postBasePath}/${olderPost.id}/`}>
 							<span>Older story →</span>
 							<strong>{olderPost.title}</strong>
 						</a>

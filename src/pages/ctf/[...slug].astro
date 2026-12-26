@@ -1,0 +1,43 @@
+---
+import { type CollectionEntry, getCollection, render } from 'astro:content';
+import BlogPost from '../../layouts/BlogPost.astro';
+
+export async function getStaticPaths() {
+	const writeups = (await getCollection('ctf')).sort(
+		(a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
+	);
+
+	return writeups.map((writeup, index) => ({
+		params: { slug: writeup.id },
+		props: {
+			writeup,
+			newerPost: index > 0
+				? { id: writeups[index - 1].id, title: writeups[index - 1].data.title }
+				: undefined,
+			olderPost: index < writeups.length - 1
+				? { id: writeups[index + 1].id, title: writeups[index + 1].data.title }
+				: undefined,
+		},
+	}));
+}
+
+type StoryLink = { id: string; title: string };
+type Props = {
+	writeup: CollectionEntry<'ctf'>;
+	newerPost?: StoryLink;
+	olderPost?: StoryLink;
+};
+
+const { writeup, newerPost, olderPost } = Astro.props;
+const { Content } = await render(writeup);
+---
+
+<BlogPost
+	{...writeup.data}
+	newerPost={newerPost}
+	olderPost={olderPost}
+	sectionLabel="CTF writeup"
+	postBasePath="/ctf"
+>
+	<Content />
+</BlogPost>

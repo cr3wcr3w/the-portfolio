@@ -16,13 +16,13 @@
   <circle cx="98" cy="153" r="5" fill="#9e2929"/><circle cx="116" cy="153" r="5" fill="#c9c5bb"/><circle cx="134" cy="153" r="5" fill="#686868"/>
   <text x="358" y="157" text-anchor="middle" fill="#686868" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">QUERY EDITOR / ORDERS.SQL</text>
   <g font-family="Courier New,monospace" font-size="17">
-    <text x="111" y="221" fill="#9e2929">SELECT</text><text x="198" y="221" fill="#f5f2ea"> users.name, orders.total</text>
-    <text x="111" y="259" fill="#9e2929">FROM</text><text x="176" y="259" fill="#f5f2ea"> users</text>
-    <text x="111" y="297" fill="#9e2929">JOIN</text><text x="176" y="297" fill="#f5f2ea"> orders</text>
-    <text x="111" y="335" fill="#9e2929">ON</text><text x="143" y="335" fill="#f5f2ea"> orders.user_id = users.id</text>
-    <text x="111" y="373" fill="#9e2929">WHERE</text><text x="187" y="373" fill="#f5f2ea"> orders.status = 'paid'</text>
-    <text x="111" y="411" fill="#9e2929">ORDER BY</text><text x="220" y="411" fill="#f5f2ea"> orders.created_at DESC</text>
-    <text x="111" y="465" fill="#b9c6a5" font-size="14">-- clear names, explicit relationships</text>
+    <text x="111" y="221" fill="#e7847f">SELECT</text><text x="198" y="221" fill="#f5f2ea"> users.name, orders.total</text>
+    <text x="111" y="259" fill="#8ab6d6">FROM</text><text x="176" y="259" fill="#f5f2ea"> users</text>
+    <text x="111" y="297" fill="#8ab6d6">JOIN</text><text x="176" y="297" fill="#f5f2ea"> orders</text>
+    <text x="111" y="335" fill="#95c795">ON</text><text x="143" y="335" fill="#f5f2ea"> orders.user_id = users.id</text>
+    <text x="111" y="373" fill="#e7847f">WHERE</text><text x="187" y="373" fill="#f5f2ea"> orders.status = 'paid'</text>
+    <text x="111" y="411" fill="#95c795">ORDER BY</text><text x="220" y="411" fill="#f5f2ea"> orders.created_at DESC</text>
+    <text x="111" y="465" fill="#95c795" font-size="14">-- clear names, explicit relationships</text>
   </g>
   <path d="M661 326h91" stroke="#9e2929" stroke-width="1.8" marker-end="url(#arrow)"/>
   <text x="706" y="306" text-anchor="middle" fill="#686868" font-family="Arial,sans-serif" font-size="10" letter-spacing="1">EXECUTE</text>
@@ -41,7 +41,7 @@
     <text x="815" y="428" fill="#171717">R. Diaz</text><text x="960" y="428" fill="#171717">$61.25</text>
   </g>
   <rect x="797" y="468" width="306" height="30" rx="2" fill="#ebe7dd"/>
-  <text x="815" y="488" fill="#686868" font-family="Arial,sans-serif" font-size="10" letter-spacing="1">4 ROWS / SORTED BY NEWEST</text>
+  <text x="815" y="488" fill="#3f6b45" font-family="Arial,sans-serif" font-size="10" letter-spacing="1">4 ROWS / SORTED BY NEWEST</text>
   <path d="M66 564h1068" stroke="#c9c5bb"/>
   <text x="66" y="602" fill="#686868" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.2">CONSISTENT NAMES MAKE QUERIES EASIER TO READ AND MAINTAIN</text>
   <text x="1134" y="602" text-anchor="end" fill="#686868" font-family="Arial,sans-serif" font-size="10">005</text>

@@ -34,23 +34,23 @@
     <rect x="665" y="158" width="222" height="37" rx="4" fill="#171717"/>
     <path d="M665 191v4h222v-4" fill="#171717"/>
     <text x="684" y="182" fill="#f5f2ea" font-size="12" font-weight="700">CUSTOMERS</text>
-    <text x="684" y="222" fill="#9e2929" font-size="11">PK</text><text x="714" y="222" fill="#171717" font-size="12">customer_id</text>
+    <text x="684" y="222" fill="#2b5f8a" font-size="11">PK</text><text x="714" y="222" fill="#171717" font-size="12">customer_id</text>
     <text x="684" y="247" fill="#171717" font-size="12">name</text><text x="684" y="272" fill="#171717" font-size="12">email</text>
 
     <rect x="920" y="158" width="222" height="145" rx="4" fill="#f5f2ea" stroke="#171717" stroke-width="1.4"/>
     <rect x="920" y="158" width="222" height="37" rx="4" fill="#171717"/>
     <path d="M920 191v4h222v-4" fill="#171717"/>
     <text x="939" y="182" fill="#f5f2ea" font-size="12" font-weight="700">ORDERS</text>
-    <text x="939" y="222" fill="#9e2929" font-size="11">PK</text><text x="969" y="222" fill="#171717" font-size="12">order_id</text>
-    <text x="939" y="247" fill="#9e2929" font-size="11">FK</text><text x="969" y="247" fill="#171717" font-size="12">customer_id</text>
+    <text x="939" y="222" fill="#2b5f8a" font-size="11">PK</text><text x="969" y="222" fill="#171717" font-size="12">order_id</text>
+    <text x="939" y="247" fill="#3f6b45" font-size="11">FK</text><text x="969" y="247" fill="#171717" font-size="12">customer_id</text>
     <text x="939" y="272" fill="#171717" font-size="12">order_date</text>
 
     <rect x="793" y="360" width="222" height="122" rx="4" fill="#f5f2ea" stroke="#171717" stroke-width="1.4"/>
     <rect x="793" y="360" width="222" height="37" rx="4" fill="#171717"/>
     <path d="M793 393v4h222v-4" fill="#171717"/>
     <text x="812" y="384" fill="#f5f2ea" font-size="12" font-weight="700">ORDER ITEMS</text>
-    <text x="812" y="425" fill="#9e2929" font-size="11">FK</text><text x="842" y="425" fill="#171717" font-size="12">order_id</text>
-    <text x="812" y="451" fill="#9e2929" font-size="11">FK</text><text x="842" y="451" fill="#171717" font-size="12">product_id</text>
+    <text x="812" y="425" fill="#3f6b45" font-size="11">FK</text><text x="842" y="425" fill="#171717" font-size="12">order_id</text>
+    <text x="812" y="451" fill="#3f6b45" font-size="11">FK</text><text x="842" y="451" fill="#171717" font-size="12">product_id</text>
   </g>
   <path d="M887 225h33M887 272h12v118h-12M1031 303v57" stroke="#9e2929" stroke-width="1.5" stroke-linecap="round"/>
   <circle cx="887" cy="225" r="3" fill="#9e2929"/><circle cx="1031" cy="303" r="3" fill="#9e2929"/>

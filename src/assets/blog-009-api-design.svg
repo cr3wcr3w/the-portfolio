@@ -17,10 +17,10 @@
     <path d="M83 216v-37a5 5 0 0 1 5-5h294a5 5 0 0 1 5 5v37z" fill="#ebe7dd"/>
     <circle cx="104" cy="195" r="5" fill="#9e2929"/><circle cx="122" cy="195" r="5" fill="#c9c5bb"/>
     <text x="235" y="199" text-anchor="middle" fill="#686868" font-size="10" font-weight="700" letter-spacing="1.3">REQUEST / JSON</text>
-    <text x="111" y="257" fill="#b9c6a5" font-family="Courier New,monospace" font-size="14">GET</text>
+    <text x="111" y="257" fill="#95c795" font-family="Courier New,monospace" font-size="14">GET</text>
     <text x="151" y="257" fill="#f5f2ea" font-family="Courier New,monospace" font-size="14">/v1/users/42</text>
     <path d="M111 278h245" stroke="#686868"/>
-    <text x="111" y="310" fill="#9e2929" font-family="Courier New,monospace" font-size="12">Accept:</text>
+    <text x="111" y="310" fill="#8ab6d6" font-family="Courier New,monospace" font-size="12">Accept:</text>
     <text x="169" y="310" fill="#f5f2ea" font-family="Courier New,monospace" font-size="12">application/json</text>
     <text x="111" y="348" fill="#686868" font-family="Courier New,monospace" font-size="12">Authorization: Bearer …</text>
     <rect x="111" y="385" width="245" height="75" rx="3" fill="#252525"/>
@@ -45,7 +45,7 @@
     <rect x="866" y="174" width="250" height="38" rx="4" fill="#171717"/>
     <path d="M866 208v4h250v-4" fill="#171717"/>
     <text x="888" y="199" fill="#f5f2ea" font-size="11" font-weight="700">200 OK</text>
-    <text x="890" y="245" fill="#9e2929" font-family="Courier New,monospace" font-size="12">{"data": { ... }}</text>
+    <text x="890" y="245" fill="#3f6b45" font-family="Courier New,monospace" font-size="12">{"data": { ... }}</text>
     <text x="890" y="273" fill="#686868" font-family="Courier New,monospace" font-size="11">"meta": { ... }</text>
     <path d="M890 296h182" stroke="#c9c5bb"/>
     <text x="890" y="317" fill="#686868" font-size="10">stable shape / clear status</text>
@@ -53,7 +53,7 @@
     <rect x="866" y="354" width="250" height="140" rx="4" fill="#f5f2ea" stroke="#c9c5bb"/>
     <text x="889" y="383" fill="#171717" font-size="11" font-weight="700" letter-spacing="1">THE SAME CONTRACT</text>
     <circle cx="893" cy="416" r="4" fill="#9e2929"/><text x="907" y="420" fill="#686868" font-size="10">meaningful status codes</text>
-    <circle cx="893" cy="443" r="4" fill="#9e2929"/><text x="907" y="447" fill="#686868" font-size="10">predictable pagination</text>
+    <circle cx="893" cy="443" r="4" fill="#2b5f8a"/><text x="907" y="447" fill="#686868" font-size="10">predictable pagination</text>
     <circle cx="893" cy="470" r="4" fill="#9e2929"/><text x="907" y="474" fill="#686868" font-size="10">consistent error details</text>
   </g>
   <path d="M66 550h1068" stroke="#c9c5bb"/>

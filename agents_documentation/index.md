@@ -542,7 +542,13 @@ Suggested starting palette:
 | Primary text | `#171717` |
 | Secondary text | `#686868` |
 | Borders and dividers | `#C9C5BB` |
-| Accent | `#9E2929` |
+| Red accent — warnings or important actions | `#9E2929` |
+| Blue accent — information or process | `#2B5F8A` |
+| Green accent — success or valid state | `#3F6B45` |
+
+For new blog cover artwork, follow the reusable [blog cover image prompt](./blog-cover-image-prompt.md).
+
+Keep the same warm paper background and subtle gray texture across blog covers. Use red, blue, and green as restrained, meaningful highlights—not as decoration—and never rely on color alone to explain a state. On dark surfaces, use lighter tints with enough contrast.
 
 Avoid:
 

@@ -1,6 +1,7 @@
 ---
 import { Image } from 'astro:assets';
 import { getCollection } from 'astro:content';
+import ArchiveControls from '../../components/ArchiveControls.astro';
 import BaseHead from '../../components/BaseHead.astro';
 import Footer from '../../components/Footer.astro';
 import FormattedDate from '../../components/FormattedDate.astro';
@@ -20,7 +21,7 @@ const pageDescription = 'Capture the Flag challenge writeups, techniques, and le
 	</head>
 	<body>
 		<Header />
-		<main class="ctf-archive">
+		<main class="ctf-archive" data-searchable-archive>
 			<div class="archive-heading">
 				<p class="eyebrow"><span aria-hidden="true">✳</span> Capture the flag</p>
 				<div class="archive-title-row">
@@ -32,10 +33,23 @@ const pageDescription = 'Capture the Flag challenge writeups, techniques, and le
 				</p>
 			</div>
 
+			{writeups.length > 0 && (
+				<ArchiveControls
+					resultsId="ctf-results"
+					itemSingular="writeup"
+					itemPlural="writeups"
+				/>
+			)}
+
 			{writeups.length > 0 ? (
-				<section class="writeup-grid" aria-label="CTF writeups">
+				<section class="writeup-grid" id="ctf-results" aria-label="CTF writeups">
 					{writeups.map((writeup) => (
-						<article class="writeup-card">
+						<article
+							class="writeup-card"
+							data-archive-card
+							data-search-title={writeup.data.title}
+							data-search-description={writeup.data.description}
+						>
 							{writeup.data.heroImage && (
 								<a class="writeup-image" href={`/ctf/${writeup.id}/`} aria-hidden="true" tabindex="-1">
 									<Image
@@ -58,6 +72,7 @@ const pageDescription = 'Capture the Flag challenge writeups, techniques, and le
 						</article>
 					))}
 				</section>
+				<p class="empty-state" data-no-results hidden></p>
 			) : (
 				<p class="empty-state">No CTF writeups have been published yet. Check back soon.</p>
 			)}

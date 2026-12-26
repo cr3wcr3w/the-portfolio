@@ -1,0 +1,225 @@
+---
+interface Props {
+	resultsId: string;
+	itemSingular: string;
+	itemPlural: string;
+}
+
+const { resultsId, itemSingular, itemPlural } = Astro.props;
+---
+
+<div
+	class="archive-tools"
+	data-archive-tools
+	data-item-singular={itemSingular}
+	data-item-plural={itemPlural}
+	hidden
+>
+	<label class="archive-search">
+		<span>Search titles and descriptions</span>
+		<input
+			type="search"
+			data-archive-search
+			aria-controls={resultsId}
+			placeholder="Search the archive"
+			autocomplete="off"
+		/>
+	</label>
+	<p class="archive-result-count" data-result-count aria-live="polite"></p>
+	<nav class="archive-pagination" aria-label="Archive pagination">
+		<button type="button" data-previous-page>Previous</button>
+		<p data-page-status aria-live="polite"></p>
+		<button type="button" data-next-page>Next</button>
+	</nav>
+</div>
+
+<script>
+	const initializeArchive = () => {
+		const archive = document.querySelector<HTMLElement>('[data-searchable-archive]');
+		const tools = archive?.querySelector<HTMLElement>('[data-archive-tools]');
+		const search = archive?.querySelector<HTMLInputElement>('[data-archive-search]');
+		const cards = Array.from(
+			archive?.querySelectorAll<HTMLElement>('[data-archive-card]') ?? [],
+		);
+		const pagination = archive?.querySelector<HTMLElement>('.archive-pagination');
+		const previous = archive?.querySelector<HTMLButtonElement>('[data-previous-page]');
+		const next = archive?.querySelector<HTMLButtonElement>('[data-next-page]');
+		const pageStatus = archive?.querySelector<HTMLElement>('[data-page-status]');
+		const resultCount = archive?.querySelector<HTMLElement>('[data-result-count]');
+		const noResults = archive?.querySelector<HTMLElement>('[data-no-results]');
+
+		if (
+			!archive ||
+			!tools ||
+			!search ||
+			!pagination ||
+			!previous ||
+			!next ||
+			!pageStatus ||
+			!resultCount ||
+			!noResults ||
+			cards.length === 0 ||
+			archive.dataset.initialized === 'true'
+		) {
+			return;
+		}
+
+		archive.dataset.initialized = 'true';
+		const pageSize = 6;
+		const itemSingular = tools.dataset.itemSingular ?? 'item';
+		const itemPlural = tools.dataset.itemPlural ?? 'items';
+		let currentPage = 1;
+
+		const updateArchive = () => {
+			const query = search.value.trim().toLowerCase();
+			const matchingCards = cards.filter((card) => {
+				const title = card.dataset.searchTitle?.toLowerCase() ?? '';
+				const description = card.dataset.searchDescription?.toLowerCase() ?? '';
+				return `${title} ${description}`.includes(query);
+			});
+			const pageCount = Math.max(1, Math.ceil(matchingCards.length / pageSize));
+			currentPage = Math.min(currentPage, pageCount);
+
+			const firstIndex = (currentPage - 1) * pageSize;
+			const visibleCards = new Set(matchingCards.slice(firstIndex, firstIndex + pageSize));
+			for (const card of cards) {
+				card.hidden = !visibleCards.has(card);
+			}
+
+			const visibleCount = Math.min(pageSize, matchingCards.length - firstIndex);
+			resultCount.textContent = query
+				? `${matchingCards.length} matching ${matchingCards.length === 1 ? itemSingular : itemPlural}`
+				: `Showing ${matchingCards.length === 0 ? 0 : firstIndex + 1}–${firstIndex + visibleCount} of ${cards.length} ${itemPlural}`;
+			pageStatus.textContent = `Page ${currentPage} of ${pageCount}`;
+			previous.disabled = currentPage === 1;
+			next.disabled = currentPage === pageCount;
+			pagination.hidden = matchingCards.length <= pageSize;
+			noResults.hidden = matchingCards.length > 0;
+			noResults.textContent = query
+				? `No ${itemPlural} match “${search.value.trim()}”.`
+				: `No ${itemPlural} have been published yet.`;
+		};
+
+		search.addEventListener('input', () => {
+			currentPage = 1;
+			updateArchive();
+		});
+		previous.addEventListener('click', () => {
+			currentPage -= 1;
+			updateArchive();
+		});
+		next.addEventListener('click', () => {
+			currentPage += 1;
+			updateArchive();
+		});
+
+		tools.hidden = false;
+		updateArchive();
+	};
+
+	document.addEventListener('astro:page-load', initializeArchive);
+	initializeArchive();
+</script>
+
+<style>
+	.archive-tools {
+		display: grid;
+		grid-template-columns: minmax(12rem, 1fr) auto auto;
+		align-items: end;
+		gap: 1rem;
+		padding: 1rem 0;
+		border-bottom: 1px solid var(--rule);
+	}
+	.archive-tools[hidden],
+	.archive-pagination[hidden] {
+		display: none !important;
+	}
+	:global([data-archive-card][hidden]),
+	:global([data-no-results][hidden]) {
+		display: none !important;
+	}
+	.archive-search {
+		display: grid;
+		gap: 0.4rem;
+		max-width: 28rem;
+		color: var(--muted);
+		font-family: var(--mono);
+		font-size: 0.65rem;
+		font-weight: 700;
+		letter-spacing: 0.06em;
+		text-transform: uppercase;
+	}
+	.archive-search input {
+		width: 100%;
+		min-height: 2.7rem;
+		border: 1px solid var(--ink);
+		border-radius: 0;
+		padding: 0.65rem 0.75rem;
+		background: var(--paper);
+		color: var(--ink);
+		font: 400 0.9rem var(--serif);
+		letter-spacing: 0;
+		text-transform: none;
+	}
+	.archive-search input:focus-visible {
+		outline: 2px solid var(--accent);
+		outline-offset: 2px;
+	}
+	.archive-result-count,
+	.archive-pagination p {
+		margin: 0;
+		color: var(--muted);
+		font-family: var(--mono);
+		font-size: 0.62rem;
+		letter-spacing: 0.04em;
+		text-transform: uppercase;
+	}
+	.archive-pagination {
+		display: flex;
+		align-items: center;
+		gap: 0.65rem;
+	}
+	.archive-pagination button {
+		min-height: 2.5rem;
+		border: 1px solid var(--ink);
+		border-radius: 0;
+		padding: 0.5rem 0.7rem;
+		background: transparent;
+		color: var(--ink);
+		font-family: var(--mono);
+		font-size: 0.62rem;
+		font-weight: 700;
+		text-transform: uppercase;
+		cursor: pointer;
+	}
+	.archive-pagination button:hover:not(:disabled),
+	.archive-pagination button:focus-visible {
+		background: var(--ink);
+		color: var(--paper);
+	}
+	.archive-pagination button:focus-visible {
+		outline: 2px solid var(--accent);
+		outline-offset: 2px;
+	}
+	.archive-pagination button:disabled {
+		opacity: 0.45;
+		cursor: not-allowed;
+	}
+	@media (max-width: 760px) {
+		.archive-tools {
+			grid-template-columns: minmax(0, 1fr) auto;
+		}
+		.archive-search {
+			grid-column: 1 / -1;
+			max-width: none;
+		}
+	}
+	@media (max-width: 560px) {
+		.archive-tools {
+			grid-template-columns: 1fr;
+		}
+		.archive-pagination {
+			justify-content: space-between;
+		}
+	}
+</style>
